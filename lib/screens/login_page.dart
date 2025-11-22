@@ -1,11 +1,13 @@
+
+import 'package:doctor_appointment_app/screens/doctor/doctor_register_page.dart';
+import 'package:doctor_appointment_app/screens/patient/patient_register_page.dart';
 import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import '../colors.dart';
 import '../models/user_type.dart';
 import '../core/routes.dart';
 import '../services/firebase_service.dart';
-import 'doctor_register_page.dart';
-import 'patient_register_page.dart';
+
 
 class LoginPage extends StatefulWidget {
   final UserType userType;

@@ -1,7 +1,7 @@
 
-import 'screens/patient_login_page.dart';
-import 'screens/patient_profile_page.dart';
-import 'screens/patient_register_page.dart';
+import 'package:doctor_appointment_app/screens/patient/patient_login_page.dart';
+import 'package:doctor_appointment_app/screens/patient/patient_profile_page.dart';
+import 'package:doctor_appointment_app/screens/patient/patient_register_page.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 
